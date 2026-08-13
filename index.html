@@ -1,0 +1,1673 @@
+
+          <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Carnicería Charcutería Javier | Pamplona</title>
+
+    <meta name="description"
+          content="Carnicería Charcutería Javier en Pamplona. Producto de primera calidad, trato familiar y buenos precios. Servicio a domicilio.">
+
+    <meta name="theme-color" content="#8b1e1e">
+
+    <style>
+        :root {
+            --rojo: #8b1e1e;
+            --rojo-oscuro: #5d1111;
+            --rojo-claro: #b73535;
+            --crema: #fff8ed;
+            --beige: #f4eadb;
+            --blanco: #ffffff;
+            --texto: #2c2522;
+            --gris: #706863;
+            --verde: #2e7d32;
+            --dorado: #c99a3d;
+            --sombra: 0 12px 35px rgba(0,0,0,.10);
+            --radio: 18px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--crema);
+            color: var(--texto);
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        /* =========================
+           HEADER
+        ========================= */
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255,255,255,.96);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(0,0,0,.08);
+        }
+
+        .nav {
+            max-width: 1150px;
+            margin: auto;
+            min-height: 76px;
+            padding: 0 22px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 900;
+        }
+
+        .logo-icon {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: var(--rojo);
+            color: white;
+            display: grid;
+            place-items: center;
+            font-size: 23px;
+        }
+
+        .logo-text {
+            color: var(--rojo-oscuro);
+            line-height: 1.1;
+        }
+
+        .logo-text small {
+            display: block;
+            font-size: 11px;
+            color: var(--gris);
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-top: 4px;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+
+        nav a {
+            font-size: 14px;
+            font-weight: 700;
+            transition: .25s;
+        }
+
+        nav a:hover {
+            color: var(--rojo);
+        }
+
+        .nav-call {
+            background: var(--rojo);
+            color: white;
+            padding: 11px 17px;
+            border-radius: 30px;
+        }
+
+        .nav-call:hover {
+            background: var(--rojo-oscuro);
+            color: white;
+        }
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .hero {
+            min-height: 650px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            background:
+                linear-gradient(90deg,
+                    rgba(55,10,10,.90) 0%,
+                    rgba(55,10,10,.70) 45%,
+                    rgba(55,10,10,.20) 100%),
+                linear-gradient(135deg, #721717, #b44a32);
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            right: -150px;
+            top: -150px;
+            border-radius: 50%;
+            background: rgba(255,255,255,.08);
+        }
+
+        .hero::after {
+            content: "JAVIER";
+            position: absolute;
+            right: 4%;
+            bottom: 20px;
+            font-size: clamp(70px, 14vw, 180px);
+            font-weight: 900;
+            color: rgba(255,255,255,.05);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 1150px;
+            width: 100%;
+            margin: auto;
+            padding: 80px 22px;
+            color: white;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255,255,255,.13);
+            border: 1px solid rgba(255,255,255,.25);
+            padding: 8px 14px;
+            border-radius: 30px;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .badge span {
+            color: #ffd45c;
+        }
+
+        .hero h1 {
+            font-family: Georgia, serif;
+            font-size: clamp(44px, 7vw, 78px);
+            line-height: 1.02;
+            max-width: 760px;
+            margin-bottom: 22px;
+        }
+
+        .hero h1 em {
+            color: #ffd99c;
+            font-style: normal;
+        }
+
+        .hero p {
+            max-width: 650px;
+            font-size: 19px;
+            color: rgba(255,255,255,.88);
+            margin-bottom: 32px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        .btn {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            gap: 9px;
+            padding: 15px 23px;
+            border-radius: 10px;
+            font-weight: 800;
+            transition: .25s;
+            border: 2px solid transparent;
+        }
+
+        .btn-primary {
+            background: white;
+            color: var(--rojo);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,.18);
+        }
+
+        .btn-outline {
+            border-color: rgba(255,255,255,.55);
+            color: white;
+        }
+
+        .btn-outline:hover {
+            background: white;
+            color: var(--rojo);
+        }
+
+        /* =========================
+           RATING
+        ========================= */
+
+        .rating-strip {
+            background: white;
+            box-shadow: var(--sombra);
+            position: relative;
+            z-index: 5;
+            margin: -45px auto 0;
+            max-width: 1050px;
+            width: calc(100% - 40px);
+            border-radius: 18px;
+            padding: 22px 30px;
+            display: grid;
+            grid-template-columns: 1fr 1px 1fr 1fr;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .rating-number {
+            font-size: 38px;
+            font-weight: 900;
+            color: var(--rojo);
+        }
+
+        .stars {
+            color: #e8a900;
+            letter-spacing: 2px;
+            font-size: 18px;
+        }
+
+        .rating-divider {
+            width: 1px;
+            height: 45px;
+            background: #ddd;
+        }
+
+        .rating-item strong {
+            display: block;
+            font-size: 16px;
+        }
+
+        .rating-item span {
+            color: var(--gris);
+            font-size: 13px;
+        }
+
+        /* =========================
+           GENERAL
+        ========================= */
+
+        section {
+            padding: 95px 22px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .section-label {
+            color: var(--rojo);
+            text-transform: uppercase;
+            font-weight: 900;
+            letter-spacing: 2px;
+            font-size: 12px;
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            font-family: Georgia, serif;
+            font-size: clamp(34px, 5vw, 52px);
+            line-height: 1.1;
+            margin-bottom: 18px;
+            color: var(--rojo-oscuro);
+        }
+
+        .section-intro {
+            max-width: 680px;
+            color: var(--gris);
+            font-size: 17px;
+        }
+
+        /* =========================
+           SOBRE NOSOTROS
+        ========================= */
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-card {
+            background: var(--beige);
+            border-radius: 25px;
+            padding: 45px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-card::after {
+            content: "J";
+            position: absolute;
+            right: -20px;
+            bottom: -65px;
+            font-family: Georgia, serif;
+            font-size: 250px;
+            font-weight: bold;
+            color: rgba(139,30,30,.08);
+        }
+
+        .about-card h3 {
+            font-family: Georgia, serif;
+            font-size: 32px;
+            margin-bottom: 15px;
+            color: var(--rojo-oscuro);
+        }
+
+        .about-card p {
+            color: #625952;
+            position: relative;
+            z-index: 2;
+        }
+
+        .values {
+            display: grid;
+            gap: 18px;
+            margin-top: 28px;
+        }
+
+        .value {
+            display: flex;
+            gap: 14px;
+            align-items: flex-start;
+        }
+
+        .value-icon {
+            flex: 0 0 42px;
+            width: 42px;
+            height: 42px;
+            background: #f7e0d4;
+            border-radius: 10px;
+            display: grid;
+            place-items: center;
+            font-size: 20px;
+        }
+
+        .value strong {
+            display: block;
+            margin-bottom: 2px;
+        }
+
+        .value span {
+            color: var(--gris);
+            font-size: 14px;
+        }
+
+        /* =========================
+           PRODUCTOS
+        ========================= */
+
+        .products {
+            background: white;
+        }
+
+        .product-grid {
+            margin-top: 45px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .product {
+            padding: 30px;
+            border: 1px solid #eadfd3;
+            border-radius: var(--radio);
+            background: #fffdfa;
+            transition: .3s;
+        }
+
+        .product:hover {
+            transform: translateY(-7px);
+            box-shadow: var(--sombra);
+            border-color: transparent;
+        }
+
+        .product-icon {
+            width: 58px;
+            height: 58px;
+            background: #f7e4d8;
+            border-radius: 14px;
+            display: grid;
+            place-items: center;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .product h3 {
+            font-family: Georgia, serif;
+            color: var(--rojo-oscuro);
+            font-size: 23px;
+            margin-bottom: 9px;
+        }
+
+        .product p {
+            color: var(--gris);
+            font-size: 14px;
+        }
+
+        /* =========================
+           SERVICIO DOMICILIO
+        ========================= */
+
+        .delivery {
+            background: var(--rojo-oscuro);
+            color: white;
+        }
+
+        .delivery-grid {
+            display: grid;
+            grid-template-columns: 1.2fr .8fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .delivery .section-label {
+            color: #ffd99c;
+        }
+
+        .delivery .section-title {
+            color: white;
+        }
+
+        .delivery p {
+            color: rgba(255,255,255,.78);
+            font-size: 17px;
+        }
+
+        .delivery-box {
+            background: rgba(255,255,255,.09);
+            border: 1px solid rgba(255,255,255,.15);
+            padding: 35px;
+            border-radius: 20px;
+        }
+
+        .delivery-box h3 {
+            font-family: Georgia, serif;
+            font-size: 27px;
+            margin-bottom: 15px;
+        }
+
+        .delivery-list {
+            list-style: none;
+            display: grid;
+            gap: 13px;
+        }
+
+        .delivery-list li::before {
+            content: "✓";
+            color: #ffd45c;
+            font-weight: 900;
+            margin-right: 10px;
+        }
+
+        /* =========================
+           RESEÑAS
+        ========================= */
+
+        .reviews {
+            background: var(--crema);
+        }
+
+        .reviews-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            gap: 30px;
+        }
+
+        .reviews-score {
+            text-align: right;
+        }
+
+        .reviews-score strong {
+            font-size: 50px;
+            color: var(--rojo);
+            display: block;
+            line-height: 1;
+        }
+
+        .review-grid {
+            margin-top: 45px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .review {
+            background: white;
+            border-radius: 18px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,.05);
+        }
+
+        .review-stars {
+            color: #e2a400;
+            letter-spacing: 2px;
+            margin-bottom: 18px;
+        }
+
+        .review p {
+            font-family: Georgia, serif;
+            font-size: 17px;
+            color: #443b36;
+            margin-bottom: 20px;
+        }
+
+        .review-author {
+            font-weight: 800;
+            font-size: 14px;
+        }
+
+        .review-author span {
+            color: var(--gris);
+            display: block;
+            font-weight: normal;
+            font-size: 12px;
+        }
+
+        /* =========================
+           UBICACIÓN
+        ========================= */
+
+        .location {
+            background: white;
+        }
+
+        .location-grid {
+            display: grid;
+            grid-template-columns: .9fr 1.1fr;
+            gap: 35px;
+            margin-top: 45px;
+        }
+
+        .contact-card {
+            background: var(--beige);
+            border-radius: 20px;
+            padding: 35px;
+        }
+
+        .contact-row {
+            display: flex;
+            gap: 15px;
+            padding: 18px 0;
+            border-bottom: 1px solid rgba(0,0,0,.09);
+        }
+
+        .contact-row:last-child {
+            border-bottom: none;
+        }
+
+        .contact-icon {
+            width: 42px;
+            height: 42px;
+            flex: 0 0 42px;
+            background: white;
+            border-radius: 10px;
+            display: grid;
+            place-items: center;
+        }
+
+        .contact-row strong {
+            display: block;
+        }
+
+        .contact-row span {
+            color: var(--gris);
+            font-size: 14px;
+        }
+
+        .map {
+            min-height: 420px;
+            background:
+                linear-gradient(rgba(90,65,50,.12), rgba(90,65,50,.12)),
+                repeating-linear-gradient(
+                    45deg,
+                    #e9e1d6,
+                    #e9e1d6 10px,
+                    #e1d8cc 10px,
+                    #e1d8cc 12px
+                );
+            border-radius: 20px;
+            display: grid;
+            place-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .map-card {
+            background: white;
+            padding: 25px;
+            width: min(85%, 370px);
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0,0,0,.15);
+        }
+
+        .map-pin {
+            width: 55px;
+            height: 55px;
+            background: var(--rojo);
+            color: white;
+            border-radius: 50% 50% 50% 0;
+            transform: rotate(-45deg);
+            margin: 0 auto 20px;
+            display: grid;
+            place-items: center;
+        }
+
+        .map-pin span {
+            transform: rotate(45deg);
+        }
+
+        .map-card h3 {
+            font-family: Georgia, serif;
+            color: var(--rojo-oscuro);
+            margin-bottom: 8px;
+        }
+
+        .map-card p {
+            color: var(--gris);
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        /* =========================
+           CTA
+        ========================= */
+
+        .cta {
+            padding: 75px 22px;
+            background:
+                radial-gradient(circle at top right, rgba(255,255,255,.12), transparent 35%),
+                var(--rojo);
+            color: white;
+            text-align: center;
+        }
+
+        .cta h2 {
+            font-family: Georgia, serif;
+            font-size: clamp(35px, 5vw, 55px);
+            margin-bottom: 12px;
+        }
+
+        .cta p {
+            color: rgba(255,255,255,.82);
+            max-width: 600px;
+            margin: 0 auto 25px;
+        }
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            background: #2c1614;
+            color: white;
+            padding: 45px 22px 25px;
+        }
+
+        .footer-grid {
+            max-width: 1100px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 50px;
+        }
+
+        footer h3 {
+            font-family: Georgia, serif;
+            margin-bottom: 12px;
+        }
+
+        footer p,
+        footer li {
+            color: rgba(255,255,255,.65);
+            font-size: 14px;
+        }
+
+        footer ul {
+            list-style: none;
+            display: grid;
+            gap: 7px;
+        }
+
+        .footer-bottom {
+            max-width: 1100px;
+            margin: 35px auto 0;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,.1);
+            text-align: center;
+            color: rgba(255,255,255,.45);
+            font-size: 12px;
+        }
+
+        /* =========================
+           BOTÓN FLOTANTE
+        ========================= */
+
+        .floating-call {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            z-index: 999;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--rojo);
+            color: white;
+            display: grid;
+            place-items: center;
+            font-size: 24px;
+            box-shadow: 0 8px 25px rgba(0,0,0,.25);
+            transition: .25s;
+        }
+
+        .floating-call:hover {
+            transform: scale(1.08);
+            background: var(--rojo-oscuro);
+        }
+
+        /* =========================
+           RESPONSIVE
+        ========================= */
+
+        @media (max-width: 850px) {
+
+            nav a:not(.nav-call) {
+                display: none;
+            }
+
+            .hero {
+                min-height: 610px;
+            }
+
+            .rating-strip {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .rating-divider {
+                display: none;
+            }
+
+            .about-grid,
+            .delivery-grid,
+            .location-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .product-grid,
+            .review-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            section {
+                padding: 70px 18px;
+            }
+
+            .nav {
+                padding: 0 16px;
+            }
+
+            .logo-text {
+                font-size: 14px;
+            }
+
+            .logo-icon {
+                width: 39px;
+                height: 39px;
+                font-size: 19px;
+            }
+
+            .nav-call {
+                padding: 9px 12px;
+                font-size: 12px;
+            }
+
+            .hero-content {
+                padding: 70px 20px;
+            }
+
+            .hero h1 {
+                font-size: 44px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            .rating-strip {
+                width: calc(100% - 28px);
+                padding: 20px;
+                grid-template-columns: 1fr 1fr;
+                gap: 15px;
+            }
+
+            .rating-number {
+                font-size: 30px;
+            }
+
+            .about-card {
+                padding: 30px;
+            }
+
+            .product-grid,
+            .review-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .reviews-head {
+                display: block;
+            }
+
+            .reviews-score {
+                text-align: left;
+                margin-top: 25px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .map {
+                min-height: 330px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header>
+    <div class="nav">
+
+        <a href="#inicio" class="logo">
+            <div class="logo-icon">🥩</div>
+
+            <div class="logo-text">
+                Carnicería Charcutería Javier
+                <small>Pamplona · Navarra</small>
+            </div>
+        </a>
+
+        <nav>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#productos">Productos</a>
+            <a href="#opiniones">Opiniones</a>
+            <a href="#contacto">Contacto</a>
+
+            <a class="nav-call" href="tel:948222700">
+                ☎ Llamar
+            </a>
+        </nav>
+
+    </div>
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<main id="inicio">
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <div class="badge">
+                <span>★★★★★</span>
+                4,8 · 41 reseñas
+            </div>
+
+            <h1>
+                Calidad y tradición
+                <em>en cada corte.</em>
+            </h1>
+
+            <p>
+                Carnicería y charcutería de confianza en el corazón de
+                Pamplona. Producto de primera calidad, trato familiar
+                y buenos precios.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a class="btn btn-primary" href="tel:948222700">
+                    ☎ 948 22 27 00
+                </a>
+
+                <a class="btn btn-outline"
+                   href="https://www.google.com/maps/search/?api=1&query=C.+de+San+Antón+27+31001+Pamplona+Navarra"
+                   target="_blank"
+                   rel="noopener">
+                    📍 Cómo llegar
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         RATING
+    ========================= -->
+
+    <div class="rating-strip">
+
+        <div class="rating-item">
+            <div class="rating-number">4,8</div>
+            <div class="stars">★★★★★</div>
+        </div>
+
+        <div class="rating-divider"></div>
+
+        <div class="rating-item">
+            <strong>41 reseñas</strong>
+            <span>Clientes satisfechos</span>
+        </div>
+
+        <div class="rating-item">
+            <strong>Servicio a domicilio</strong>
+            <span>Consulta disponibilidad</span>
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         NOSOTROS
+    ========================= -->
+
+    <section id="nosotros">
+
+        <div class="container about-grid">
+
+            <div>
+
+                <div class="section-label">
+                    Nuestra carnicería
+                </div>
+
+                <h2 class="section-title">
+                    Una tienda de confianza, generación tras generación.
+                </h2>
+
+                <p class="section-intro">
+                    En Carnicería Charcutería Javier apostamos por algo
+                    sencillo: buenos productos, atención cercana y un
+                    servicio cuidado para nuestros clientes.
+                </p>
+
+                <div class="values">
+
+                    <div class="value">
+                        <div class="value-icon">🥩</div>
+
+                        <div>
+                            <strong>Producto de calidad</strong>
+                            <span>
+                                Seleccionamos productos pensando siempre
+                                en la calidad y el sabor.
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="value">
+                        <div class="value-icon">🤝</div>
+
+                        <div>
+                            <strong>Trato familiar</strong>
+                            <span>
+                                Atención cercana y personalizada para
+                                nuestros clientes.
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="value">
+                        <div class="value-icon">⭐</div>
+
+                        <div>
+                            <strong>Experiencia y confianza</strong>
+                            <span>
+                                Una tradición familiar construida con
+                                esfuerzo y dedicación.
+                            </span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="about-card">
+
+                <h3>El sabor de siempre</h3>
+
+                <p>
+                    Nuestro objetivo es que cuando vengas a comprar,
+                    encuentres productos de calidad y recibas el trato
+                    cercano que caracteriza al comercio de barrio.
+                </p>
+
+                <br>
+
+                <p>
+                    Porque detrás de cada compra hay algo más importante:
+                    la confianza de nuestros clientes.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         PRODUCTOS
+    ========================= -->
+
+    <section id="productos" class="products">
+
+        <div class="container">
+
+            <div class="section-label">
+                Qué encontrarás
+            </div>
+
+            <h2 class="section-title">
+                Carnicería y charcutería
+            </h2>
+
+            <p class="section-intro">
+                Una selección pensada para tus comidas de cada día,
+                reuniones familiares y ocasiones especiales.
+            </p>
+
+
+            <div class="product-grid">
+
+                <article class="product">
+                    <div class="product-icon">🥩</div>
+                    <h3>Carnicería</h3>
+                    <p>
+                        Carnes seleccionadas y preparadas con cuidado
+                        para que lleguen a tu mesa con toda su calidad.
+                    </p>
+                </article>
+
+
+                <article class="product">
+                    <div class="product-icon">🍖</div>
+                    <h3>Charcutería</h3>
+                    <p>
+                        Productos de charcutería para preparar
+                        bocadillos, tablas, aperitivos y comidas.
+                    </p>
+                </article>
+
+
+                <article class="product">
+                    <div class="product-icon">🌭</div>
+                    <h3>Txistorra</h3>
+                    <p>
+                        Una de las especialidades que nuestros clientes
+                        destacan especialmente.
+                    </p>
+                </article>
+
+
+                <article class="product">
+                    <div class="product-icon">🥟</div>
+                    <h3>Preparados</h3>
+                    <p>
+                        Preparaciones prácticas para disfrutar de una
+                        buena comida sin complicaciones.
+                    </p>
+                </article>
+
+
+                <article class="product">
+                    <div class="product-icon">🧀</div>
+                    <h3>Jamón y queso</h3>
+                    <p>
+                        Combinaciones y preparados ideales para toda
+                        la familia.
+                    </p>
+                </article>
+
+
+                <article class="product">
+                    <div class="product-icon">🏠</div>
+                    <h3>A domicilio</h3>
+                    <p>
+                        Pregúntanos por nuestro servicio de entrega
+                        a domicilio.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         DOMICILIO
+    ========================= -->
+
+    <section class="delivery">
+
+        <div class="container delivery-grid">
+
+            <div>
+
+                <div class="section-label">
+                    Comodidad
+                </div>
+
+                <h2 class="section-title">
+                    Tu compra, también a domicilio.
+                </h2>
+
+                <p>
+                    Si no puedes acercarte a la tienda, pregúntanos por
+                    nuestro servicio a domicilio y te informaremos sobre
+                    disponibilidad y condiciones.
+                </p>
+
+                <br>
+
+                <a class="btn btn-primary" href="tel:948222700">
+                    ☎ Consultar por teléfono
+                </a>
+
+            </div>
+
+
+            <div class="delivery-box">
+
+                <h3>¿Necesitas hacer un pedido?</h3>
+
+                <ul class="delivery-list">
+
+                    <li>
+                        Llámanos al 948 22 27 00
+                    </li>
+
+                    <li>
+                        Cuéntanos qué necesitas
+                    </li>
+
+                    <li>
+                        Consulta disponibilidad
+                    </li>
+
+                    <li>
+                        Pregunta por la entrega a domicilio
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         OPINIONES
+    ========================= -->
+
+    <section id="opiniones" class="reviews">
+
+        <div class="container">
+
+            <div class="reviews-head">
+
+                <div>
+
+                    <div class="section-label">
+                        Lo que dicen nuestros clientes
+                    </div>
+
+                    <h2 class="section-title">
+                        La confianza se gana con el tiempo.
+                    </h2>
+
+                    <p class="section-intro">
+                        Una valoración de 4,8 sobre 5 basada en 41 reseñas.
+                    </p>
+
+                </div>
+
+                <div class="reviews-score">
+
+                    <strong>4,8</strong>
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+                    <small>
+                        41 reseñas
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="review-grid">
+
+                <article class="review">
+
+                    <div class="review-stars">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        “Magnífico producto, magníficos profesionales,
+                        magníficos precios.”
+                    </p>
+
+                    <div class="review-author">
+                        Estefania
+                        <span>Cliente</span>
+                    </div>
+
+                </article>
+
+
+                <article class="review">
+
+                    <div class="review-stars">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        “Buen servicio, rapidez y lo que es más importante:
+                        calidad de producto.”
+                    </p>
+
+                    <div class="review-author">
+                        Imanol Z.
+                        <span>Cliente</span>
+                    </div>
+
+                </article>
+
+
+                <article class="review">
+
+                    <div class="review-stars">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        “Trato familiar y buen producto.”
+                    </p>
+
+                    <div class="review-author">
+                        raul Blasco Perez
+                        <span>Cliente</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CONTACTO
+    ========================= -->
+
+    <section id="contacto" class="location">
+
+        <div class="container">
+
+            <div class="section-label">
+                Visítanos
+            </div>
+
+            <h2 class="section-title">
+                Estamos en Pamplona.
+            </h2>
+
+            <p class="section-intro">
+                Ven a visitarnos o llámanos para consultar cualquier duda
+                sobre nuestros productos y servicios.
+            </p>
+
+
+            <div class="location-grid">
+
+                <div class="contact-card">
+
+                    <div class="contact-row">
+
+                        <div class="contact-icon">
+                            📍
+                        </div>
+
+                        <div>
+                            <strong>Dirección</strong>
+                            <span>
+                                C. de San Antón, 27<br>
+                                31001 Pamplona, Navarra
+                            </span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-row">
+
+                        <div class="contact-icon">
+                            ☎
+                        </div>
+
+                        <div>
+                            <strong>Teléfono</strong>
+
+                            <span>
+                                <a href="tel:948222700">
+                                    948 22 27 00
+                                </a>
+                            </span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-row">
+
+                        <div class="contact-icon">
+                            🕐
+                        </div>
+
+                        <div>
+                            <strong>Horario</strong>
+
+                            <span>
+                                Consulta el horario actualizado
+                                antes de tu visita.
+                            </span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-row">
+
+                        <div class="contact-icon">
+                            🏠
+                        </div>
+
+                        <div>
+                            <strong>Servicio a domicilio</strong>
+
+                            <span>
+                                Disponible. Consulta condiciones
+                                por teléfono.
+                            </span>
+                        </div>
+
+                    </div>
+
+
+                    <br>
+
+                    <a class="btn"
+                       style="background:var(--rojo);color:white;width:100%;"
+                       href="tel:948222700">
+                        ☎ Llamar ahora
+                    </a>
+
+                </div>
+
+
+                <div class="map">
+
+                    <div class="map-card">
+
+                        <div class="map-pin">
+                            <span>📍</span>
+                        </div>
+
+                        <h3>Carnicería Charcutería Javier</h3>
+
+                        <p>
+                            C. de San Antón, 27<br>
+                            31001 Pamplona, Navarra
+                        </p>
+
+                        <a class="btn"
+                           style="background:var(--rojo);color:white;width:100%;"
+                           href="https://www.google.com/maps/search/?api=1&query=C.+de+San+Antón+27+31001+Pamplona+Navarra"
+                           target="_blank"
+                           rel="noopener">
+                            📍 Abrir en Google Maps
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CTA
+    ========================= -->
+
+    <section class="cta">
+
+        <h2>
+            ¿Qué necesitas hoy?
+        </h2>
+
+        <p>
+            Llámanos y estaremos encantados de atenderte.
+        </p>
+
+        <a class="btn btn-primary" href="tel:948222700">
+            ☎ 948 22 27 00
+        </a>
+
+    </section>
+
+</main>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <div class="footer-grid">
+
+        <div>
+
+            <h3>
+                Carnicería Charcutería Javier
+            </h3>
+
+            <p>
+                Producto de calidad, trato familiar y tradición
+                en Pamplona.
+            </p>
+
+            <br>
+
+            <p>
+                ★ 4,8 · 41 reseñas
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>Enlaces</h3>
+
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#opiniones">Opiniones</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+
+        </div>
+
+
+        <div>
+
+            <h3>Contacto</h3>
+
+            <ul>
+                <li>C. de San Antón, 27</li>
+                <li>31001 Pamplona, Navarra</li>
+                <li>
+                    <a href="tel:948222700">
+                        948 22 27 00
+                    </a>
+                </li>
+            </ul>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        © 2026 Carnicería Charcutería Javier · Pamplona, Navarra
+
+    </div>
+
+</footer>
+
+
+<!-- =========================
+     BOTÓN LLAMADA MÓVIL
+========================= -->
+
+<a class="floating-call"
+   href="tel:948222700"
+   aria-label="Llamar a Carnicería Charcutería Javier">
+    ☎
+</a>
+
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+
+<script>
+
+    // Animación sencilla al aparecer las tarjetas
+    const cards = document.querySelectorAll(
+        '.product, .review, .value, .about-card'
+    );
+
+    const observer = new IntersectionObserver(
+        (entries) => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+
+                    observer.unobserve(entry.target);
+                }
+
+            });
+
+        },
+        {
+            threshold: 0.12
+        }
+    );
+
+
+    cards.forEach(card => {
+
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(20px)';
+        card.style.transition = 'opacity .6s ease, transform .6s ease';
+
+        observer.observe(card);
+
+    });
+
+</script>
+
+</body>
+</html>   
